@@ -20,10 +20,10 @@
 
 # Mes del análisis: Abril 2021
 
-| Alineado a la izquierda | Alineado en el centro | Alineado a la derecha |
-| :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
-| git diff     | git diff       | git diff      |
+| Criterio    | Casos       |
+| ----------- | ----------- |
+| Mes (punto de corte del reporte)      | Mayo       |
+| Casos secuenciados a este mes  | 618        |
 
 
 Recursos 
