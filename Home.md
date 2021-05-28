@@ -27,3 +27,9 @@
 
 Recursos 
 # ### ## [Prueba](https://www.sciencedirect.com/science/article/pii/S1567134821001696?via%3Dihub)
+
+
+
+
+_Contacto:_
+Dr. Jose Arturo Molina Mora, Ph.D. Microbiólogo bioinformático de la Facultad de Microbiología, Universidad de Costa Rica. E-mail: jose.molinamora@ucr.ac.cr
