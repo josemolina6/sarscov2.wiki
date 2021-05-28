@@ -1,7 +1,5 @@
 # Vigilancia genómica de SARS-CoV-2 en Costa Rica
 
-# Mes del análisis: Abril 2021
-
 ![](https://github.com/josemolina6/sarscov2/blob/main/image1-genome.jpg)
 
 ## Estrategia Bioinformática y de inteligencia artificial para el estudio de mutaciones, evolución del virus y posibles asociaciones clínicas
@@ -18,6 +16,9 @@
 ## Mutaciones y evolución viral
 
 ## 
+
+
+# Mes del análisis: Abril 2021
 
 | Alineado a la izquierda | Alineado en el centro | Alineado a la derecha |
 | :---         |     :---:      |          ---: |
