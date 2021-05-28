@@ -29,6 +29,13 @@ Dr. Jose Arturo Molina Mora, Ph.D.
 | Mes (punto de corte del reporte)      | Mayo       |
 | Casos secuenciados a este mes  | 618        |
 
+En Costa Rica se reportan más de 600 genomas secuenciados a mayo 2021. La distribución de mutaciones en los diferentes genes del virus se muestra a continuación:
+
+Dichas mutaciones son los elementos que clasifican a las genomas en los linajes, incluidos los linajes de preocupación, de interés o los que circulan particularmente en Costa Rica:
+
+
+
+
 ***
 
 Recursos 
