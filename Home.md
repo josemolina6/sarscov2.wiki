@@ -1,5 +1,7 @@
 # Vigilancia genómica de SARS-CoV-2 en Costa Rica
 
+Dr. Jose Arturo Molina Mora, Ph.D.
+
 ![](https://github.com/josemolina6/sarscov2/blob/main/image1-genome.jpg)
 
 ## Estrategia Bioinformática y de inteligencia artificial para el estudio de mutaciones, evolución del virus y posibles asociaciones clínicas
@@ -17,6 +19,8 @@
 
 ## 
 
+
+***
 
 # Mes del análisis: Abril 2021
 
