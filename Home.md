@@ -1,4 +1,7 @@
 # Vigilancia genómica de SARS-CoV-2 en Costa Rica
+
+
+
 ## Estrategia Bioinformática y de inteligencia artificial para el estudio de mutaciones, evolución del virus y posibles asociaciones clínicas
 
 * En este sitio encontrará un resumen de los principales hallazgos de la vigilancia genómica del virus SARS-CoV-2 en Costa Rica, la cual se realiza con diversidad de análisis bioinformáticos y algoritmos de inteligencia artificial. 
